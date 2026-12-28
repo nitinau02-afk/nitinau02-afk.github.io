@@ -5,6 +5,75 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Nitin Sharma | Academic Researcher</title>
+
+<meta name="description" content="Nitin Sharma - Researcher in Human Resource Management, Organisational Behaviour, Artificial Intelligence and Algorithmic Management.">
+<meta name="author" content="Nitin Sharma">
+<meta name="theme-color" content="#172b46">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #172b46;
+  --navy-light: #263f60;
+  --gold: #b49761;
+  --background: #faf9f6;
+  --surface: #ffffff;
+  --text: #283446;
+  --muted: #707b89;
+  --border: #e8e5df;
+  --shadow: 0 12px 35px rgba(23,43,70,.07);
+}
+
+[data-theme="dark"] {
+  --background: #111923;
+  --surface: #1b2633;
+  --text: #edf1f5;
+  --muted: #b2bdca;
+  --border: #344252;
+  --navy: #e5edf7;
+  --navy-light: #cbd9e9;
+  --shadow: 0 12px 35px rgba(0,0,0,.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.75;
+  transition: background .3s, color .3s;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
 <title>Nitin Sharma | Researcher & Educator</title>
 <meta name="description" content="Academic portfolio of Nitin Sharma, researcher and educator exploring AI, organisations and the future of work.">
 
@@ -69,6 +138,62 @@ font-family:'Playfair Display',serif;
 /* NAVIGATION */
 
 header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+nav {
+  height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  color: var(--muted);
+  transition: color .2s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.theme-button,
+.menu-button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.menu-button {
+  display: none;
+  font-size: 20px;
 position:sticky;
 top:0;
 z-index:100;
@@ -127,6 +252,137 @@ display:none;
 /* HERO */
 
 .hero {
+  padding: 100px 0 90px;
+  background: linear-gradient(120deg, var(--background), var(--surface));
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.5fr .8fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.eyebrow,
+.section-label {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(44px, 6vw, 67px);
+  line-height: 1.13;
+  color: var(--navy);
+  margin: 22px 0;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 16px;
+  max-width: 650px;
+}
+
+.hero-photo {
+  padding: 9px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 21px;
+  border: 1px solid var(--navy-light);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 3px;
+  transition: .2s;
+}
+
+.btn.primary {
+  background: var(--navy-light);
+  color: white;
+}
+
+.btn:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* ACADEMIC INFORMATION */
+
+.quick-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.quick-info div {
+  padding: 24px;
+  text-align: center;
+  border-right: 1px solid var(--border);
+}
+
+.quick-info div:last-child {
+  border-right: none;
+}
+
+.quick-info strong {
+  display: block;
+  color: var(--navy);
+  font-size: 14px;
+}
+
+.quick-info span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 78px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-title {
+  font-size: 36px;
+  color: var(--navy);
+  margin: 8px 0 15px;
+}
+
+.section-intro {
+  color: var(--muted);
+  max-width: 720px;
+  margin-bottom: 35px;
 padding:75px 0 90px;
 }
 
@@ -269,6 +525,42 @@ font-size:15px;
 /* ABOUT */
 
 .about-grid {
+  display: grid;
+  grid-template-columns: 1.4fr .8fr;
+  gap: 60px;
+  margin-top: 30px;
+}
+
+.about-copy p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.sidebox {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 27px;
+}
+
+.sidebox h3 {
+  color: var(--navy);
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.sidebox ul {
+  list-style: none;
+}
+
+.sidebox li {
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.sidebox li:last-child {
+  border-bottom: none;
 display:grid;
 grid-template-columns:1.3fr .7fr;
 gap:65px;
@@ -305,6 +597,62 @@ color:var(--muted);
 
 /* RESEARCH */
 
+.feature {
+  background: #172b46;
+  color: white;
+  padding: 36px;
+  margin-bottom: 25px;
+  border-left: 4px solid var(--gold);
+}
+
+.feature .section-label {
+  color: #d6bd8c;
+}
+
+.feature h3 {
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.feature p {
+  color: #d7e0eb;
+  font-size: 14px;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 26px;
+  transition: .25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.card-number {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.card h3 {
+  color: var(--navy);
+  font-size: 20px;
+  margin: 12px 0;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 13px;
 .research-feature {
 background:#172b46;
 color:white;
@@ -366,6 +714,121 @@ color:var(--muted);
 /* PUBLICATIONS */
 
 .publication {
+  padding: 25px 0;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 45px 1fr;
+  gap: 15px;
+}
+
+.paper-icon {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--gold);
+}
+
+.publication h3 {
+  font-size: 19px;
+  color: var(--navy);
+  margin-bottom: 7px;
+}
+
+.publication p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.publication a {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 7px;
+}
+
+.status {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 7px;
+}
+
+/* EDUCATION AND EXPERIENCE */
+
+.timeline {
+  border-top: 1px solid var(--border);
+  margin-top: 25px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 30px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.timeline-date {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.timeline-item h3 {
+  color: var(--navy);
+  font-size: 20px;
+}
+
+.timeline-item .institution {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.timeline-item p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+/* METHODS */
+
+.methods-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.method-box {
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.method-box h3 {
+  color: var(--navy);
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.method-box p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* LEADERSHIP */
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
 display:grid;
 grid-template-columns:60px 1fr;
 gap:20px;
@@ -492,6 +955,25 @@ margin-top:10px;
 /* COLLABORATION */
 
 .collaboration {
+  background: #172b46;
+  color: white;
+}
+
+.collaboration h2 {
+  font-size: 37px;
+  margin: 12px 0;
+}
+
+.collaboration p {
+  color: #d7e0eb;
+  max-width: 750px;
+}
+
+.collaboration .btn {
+  margin-top: 25px;
+  background: var(--gold);
+  color: white;
+  border-color: var(--gold);
 background:#172b46;
 color:white;
 }
@@ -517,6 +999,46 @@ border-color:var(--gold);
 /* CONTACT */
 
 .contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.contact-grid p {
+  color: var(--muted);
+}
+
+.contact-links {
+  display: grid;
+  gap: 12px;
+}
+
+.contact-link {
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: .2s;
+}
+
+.contact-link:hover {
+  border-color: var(--gold);
+  transform: translateX(3px);
+}
+
+.contact-link span {
+  display: block;
+  font-size: 10px;
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.contact-link strong {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  overflow-wrap: anywhere;
 display:grid;
 grid-template-columns:1fr 1fr;
 gap:55px;
@@ -561,6 +1083,20 @@ overflow-wrap:anywhere;
 /* FOOTER */
 
 footer {
+  background: #172b46;
+  color: #d7e0eb;
+  padding: 28px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+footer p {
+  font-size: 12px;
 padding:28px 0;
 background:#172b46;
 color:white;
@@ -592,6 +1128,85 @@ transform:translateY(0);
 
 /* MOBILE */
 
+@media(max-width: 850px) {
+  .hero-grid,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero-photo {
+    max-width: 320px;
+  }
+
+  .research-grid,
+  .leadership-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: var(--background);
+    padding: 22px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .menu-button {
+    display: block;
+  }
+}
+
+@media(max-width: 560px) {
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  section {
+    padding: 55px 0;
+  }
+
+  .section-title {
+    font-size: 29px;
+  }
+
+  .research-grid,
+  .leadership-grid,
+  .methods-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .quick-info {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-info div {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hero-photo img {
+    height: 340px;
+  }
 @media(max-width:850px) {
 
 .hero-grid,.about-grid,.contact-grid {
@@ -680,6 +1295,7 @@ grid-template-columns:35px 1fr;
 <div class="container">
 <nav>
 
+<a href="#home" class="brand">Nitin Sharma.</a>
 <a href="#home" class="logo">Nitin Sharma.</a>
 
 <div class="nav-links" id="navLinks">
@@ -692,6 +1308,8 @@ grid-template-columns:35px 1fr;
 </div>
 
 <div class="nav-actions">
+<button class="theme-button" id="themeButton" aria-label="Toggle dark mode">◐</button>
+<button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
 <button id="themeButton" aria-label="Toggle dark mode">◐</button>
 <button id="menu" aria-label="Open navigation">☰</button>
 </div>
@@ -707,6 +1325,56 @@ grid-template-columns:35px 1fr;
 <section class="hero" id="home">
 <div class="container hero-grid">
 
+<div>
+<div class="eyebrow">Academic Research Portfolio</div>
+
+<h1>Nitin <span>Sharma</span></h1>
+
+<p class="hero-description">
+Human Resource Management | Organisational Behaviour |
+Artificial Intelligence | Algorithmic Management
+</p>
+
+<p class="hero-description" style="margin-top:18px">
+I am an early-career researcher interested in how artificial intelligence
+and algorithmic management are transforming employment relationships,
+organisational practices and employee experiences.
+</p>
+
+<div class="buttons">
+<a href="#research" class="btn primary">Explore My Research</a>
+<a href="#publications" class="btn">View Publications</a>
+<a href="Nitin_Sharma_CV.pdf" class="btn" target="_blank">Download Academic CV</a>
+</div>
+</div>
+
+<div class="hero-photo">
+<img src="My%20Photo.jpeg" alt="Nitin Sharma - Academic Researcher">
+</div>
+
+</div>
+</section>
+
+<!-- QUICK INFORMATION -->
+
+<div class="container quick-info">
+
+<div>
+<strong>Research Focus</strong>
+<span>AI, HRM and Employment Relations</span>
+</div>
+
+<div>
+<strong>Research Methods</strong>
+<span>PLS-SEM and Mixed Methods</span>
+</div>
+
+<div>
+<strong>Academic Identity</strong>
+<span>Research and Teaching</span>
+</div>
+
+</div>
 <div class="hero-content">
 
 <div class="welcome">Welcome to my academic portfolio</div>
@@ -750,6 +1418,35 @@ practices are reshaping the world of work.
 <section id="about">
 <div class="container">
 
+<div class="section-label">01 / About</div>
+<h2 class="section-title">About Me</h2>
+
+<div class="about-grid">
+
+<div class="about-copy">
+
+<p>
+I am an early-career researcher working at the intersection of
+Human Resource Management, Organisational Behaviour and
+technology-enabled organisational change.
+</p>
+
+<p>
+My research examines how artificial intelligence and algorithmic
+systems influence organisational decision-making, managerial
+authority and the employment relationship.
+</p>
+
+<p>
+I am particularly interested in employee trust, psychological
+contracts, organisational justice, employee voice and the
+responsible implementation of artificial intelligence in workplaces.
+</p>
+
+<p>
+My research interests include quantitative, qualitative and
+mixed-method approaches, with a focus on theoretically grounded
+and empirically testable questions.
 <div class="section-heading">
 <div class="section-label">A little introduction</div>
 <h2>About Me</h2>
@@ -787,6 +1484,12 @@ evidence-based organisational practices.
 
 </div>
 
+<aside class="sidebox">
+
+<h3>Research Interests</h3>
+
+<ul>
+<li>AI-enabled Human Resource Management</li>
 <aside class="about-card">
 <h3>Areas of Interest</h3>
 <ul>
@@ -800,6 +1503,7 @@ evidence-based organisational practices.
 <li>Digital Workplace Monitoring</li>
 <li>Future of Work</li>
 </ul>
+
 </aside>
 
 </div>
@@ -810,6 +1514,26 @@ evidence-based organisational practices.
 
 <section id="research">
 <div class="container">
+
+<div class="section-label">02 / Research</div>
+<h2 class="section-title">Research Interests & Projects</h2>
+
+<p class="section-intro">
+My research explores the relationship between technology,
+organisations, management practices and employee experiences.
+</p>
+
+<div class="feature">
+
+<div class="section-label">Current PhD Research Direction</div>
+
+<h3>
+Algorithmic Management and the Changing Employment Relationship
+</h3>
+
+<p>
+Managerial Control, Employee Voice and Responsible AI in the Future of Work.
+</p>
 
 <div class="section-heading">
 <div class="section-label">What I explore</div>
@@ -833,6 +1557,57 @@ in the Future of Work.
 <div class="research-grid">
 
 <article class="card">
+<span class="card-number">01</span>
+<h3>AI and HRM</h3>
+<p>
+Exploring the adoption and organisational implications of
+artificial intelligence in human resource management.
+</p>
+</article>
+
+<article class="card">
+<span class="card-number">02</span>
+<h3>Algorithmic Management</h3>
+<p>
+Investigating algorithmic authority, managerial control,
+decision-making and employee experiences.
+</p>
+</article>
+
+<article class="card">
+<span class="card-number">03</span>
+<h3>Employee Trust</h3>
+<p>
+Understanding trust, transparency and accountability
+in technology-mediated workplaces.
+</p>
+</article>
+
+<article class="card">
+<span class="card-number">04</span>
+<h3>Psychological Contracts</h3>
+<p>
+Examining employee expectations and perceived organisational
+obligations in changing employment relationships.
+</p>
+</article>
+
+<article class="card">
+<span class="card-number">05</span>
+<h3>Employee Voice</h3>
+<p>
+Exploring employee participation and opportunities to influence
+organisational decisions.
+</p>
+</article>
+
+<article class="card">
+<span class="card-number">06</span>
+<h3>Responsible AI</h3>
+<p>
+Examining fairness, accountability and responsible
+implementation of AI in the workplace.
+</p>
 <small>01</small>
 <h3>AI and HRM</h3>
 <p>Artificial intelligence in recruitment, HR decision-making and people management.</p>
@@ -877,6 +1652,66 @@ in the Future of Work.
 <section id="publications">
 <div class="container">
 
+<div class="section-label">03 / Publications</div>
+<h2 class="section-title">Publications & Research Outputs</h2>
+
+<p class="section-intro">
+Selected research in artificial intelligence, Human Resource
+Management and organisational practices.
+</p>
+
+<article class="publication">
+
+<div class="paper-icon">01</div>
+
+<div>
+<div class="status">Published</div>
+
+<h3>
+Trust as the Dominant Driver of AI Acceptance:
+Extended TAM with Full SEM
+</h3>
+
+<p>Published research | 2026</p>
+
+<a href="https://www.researchgate.net/profile/Nitin-Sharma-94"
+target="_blank" rel="noopener">
+View ResearchGate Profile →
+</a>
+
+</div>
+</article>
+
+<article class="publication">
+
+<div class="paper-icon">02</div>
+
+<div>
+<div class="status">Published</div>
+
+<h3>
+The Role of Artificial Intelligence in the Banking Sector
+</h3>
+
+<p>Research publication | 2025</p>
+
+</div>
+</article>
+
+<article class="publication">
+
+<div class="paper-icon">03</div>
+
+<div>
+<div class="status">Published</div>
+
+<h3>
+The Future of Human Resource Management:
+The Role of Artificial Intelligence in Shaping HR Practices
+</h3>
+
+<p>Research publication | 2025</p>
+
 <div class="section-heading">
 <div class="section-label">Academic contributions</div>
 <h2>Publications & Research</h2>
@@ -896,6 +1731,27 @@ Selected research outputs and ongoing scholarly work.
 </article>
 
 <article class="publication">
+
+<div class="paper-icon">04</div>
+
+<div>
+<div class="status">Manuscript Under Review</div>
+
+<h3>
+Integrating Strategic and Human-Centred HR Practices:
+Development and Validation of a Hierarchical HR Architecture
+</h3>
+
+<p>Management Research Review | Manuscript ID: MRR-03-2026-0251</p>
+
+</div>
+</article>
+
+<p class="section-intro" style="margin-top:25px">
+For additional research information, visit my
+<a style="color:var(--gold)"
+href="https://scholar.google.com/citations?user=nA5j7yUAAAAJ&hl=en"
+target="_blank" rel="noopener">Google Scholar profile →</a>
 <div class="pub-number">02</div>
 <div>
 <div class="pub-status">Under Review</div>
@@ -917,6 +1773,8 @@ For additional publications and research information, visit my
 <section id="education">
 <div class="container">
 
+<div class="section-label">04 / Education</div>
+<h2 class="section-title">Academic Background</h2>
 <div class="section-heading">
 <div class="section-label">Academic journey</div>
 <h2>Education</h2>
@@ -925,6 +1783,39 @@ For additional publications and research information, visit my
 <div class="timeline">
 
 <article class="timeline-item">
+
+<div class="timeline-date">2024–2026</div>
+
+<div>
+<h3>Master of Commerce</h3>
+<div class="institution">Amity University</div>
+<p>Specialisation: Human Resource Management.</p>
+</div>
+
+</article>
+
+<article class="timeline-item">
+
+<div class="timeline-date">2024–</div>
+
+<div>
+<h3>Master of Business Administration</h3>
+<div class="institution">University of Delhi – School of Open Learning</div>
+<p>Specialisation: Human Resource Management.</p>
+</div>
+
+</article>
+
+<article class="timeline-item">
+
+<div class="timeline-date">2021–2024</div>
+
+<div>
+<h3>Bachelor of Commerce (Honours)</h3>
+<div class="institution">Amity University</div>
+<p>Undergraduate studies in Commerce.</p>
+</div>
+
 <div class="timeline-date">2024–2026</div>
 <div>
 <h3>Master of Commerce</h3>
@@ -957,6 +1848,30 @@ For additional publications and research information, visit my
 
 <!-- METHODS -->
 
+<section id="methods">
+<div class="container">
+
+<div class="section-label">05 / Research Skills</div>
+<h2 class="section-title">Research Methods & Tools</h2>
+
+<div class="methods-grid">
+
+<article class="method-box">
+<h3>Research Methods</h3>
+<p>
+Quantitative research, qualitative research, mixed-methods,
+survey research, structural equation modelling,
+psychometrics and scale development.
+</p>
+</article>
+
+<article class="method-box">
+<h3>Research & Analytical Tools</h3>
+<p>
+SmartPLS, SPSS, VOSviewer, Microsoft Excel,
+Power BI and Python for data preparation.
+</p>
+</article>
 <section id="skills">
 <div class="container">
 
@@ -993,6 +1908,82 @@ and Python for data preparation.
 <section id="experience">
 <div class="container">
 
+<div class="section-label">06 / Experience</div>
+<h2 class="section-title">Academic & Professional Experience</h2>
+
+<div class="timeline">
+
+<article class="timeline-item">
+
+<div class="timeline-date">Current</div>
+
+<div>
+<h3>Co-Teacher – UK Business Studies</h3>
+<div class="institution">GLECTA Private Limited</div>
+<p>
+Supporting UK Business Studies teaching, curriculum preparation,
+learning materials, assessments and student learning.
+</p>
+</div>
+
+</article>
+
+<article class="timeline-item">
+
+<div class="timeline-date">Previous</div>
+
+<div>
+<h3>HR Associate / HR Executive</h3>
+<div class="institution">Cook N Klean</div>
+<p>
+Professional experience in Human Resource Management
+and people-related organisational activities.
+</p>
+</div>
+
+</article>
+
+<article class="timeline-item">
+
+<div class="timeline-date">Previous</div>
+
+<div>
+<h3>HR Intern</h3>
+<div class="institution">Kind Beings NGO</div>
+<p>
+Internship experience in human resource-related activities.
+</p>
+</div>
+
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- LEADERSHIP -->
+
+<section id="leadership">
+<div class="container">
+
+<div class="section-label">07 / Leadership</div>
+<h2 class="section-title">Leadership & Academic Engagement</h2>
+
+<div class="leadership-grid">
+
+<article class="card">
+<h3>President</h3>
+<p>Aparajit Club</p>
+</article>
+
+<article class="card">
+<h3>Vice President</h3>
+<p>Innovation & Entrepreneurship Cell</p>
+</article>
+
+<article class="card">
+<h3>Class Representative</h3>
+<p>Academic representation and student coordination.</p>
 <div class="section-heading">
 <div class="section-label">Professional journey</div>
 <h2>Experience & Engagement</h2>
@@ -1033,6 +2024,20 @@ and Python for data preparation.
 <section class="collaboration" id="collaboration">
 <div class="container">
 
+<div class="section-label">08 / Collaboration</div>
+
+<h2>Research & Academic Collaboration</h2>
+
+<p>
+I welcome academic conversations, research discussions and
+collaborative opportunities in AI-enabled HRM, algorithmic
+management, organisational behaviour, employee trust,
+employment relations and the future of work.
+</p>
+
+<a href="mailto:nitin.au02@gmail.com" class="btn">
+Get in Touch
+</a>
 <div class="section-label">Let's connect</div>
 
 <h2>Ideas grow through collaboration.</h2>
@@ -1054,6 +2059,8 @@ and the future of work.
 <section id="contact">
 <div class="container">
 
+<div class="section-label">09 / Contact</div>
+<h2 class="section-title">Let's Connect</h2>
 <div class="section-heading">
 <div class="section-label">Get in touch</div>
 <h2>Connect With Me</h2>
@@ -1067,6 +2074,9 @@ and professional communication.
 
 <div>
 <p>
+For academic enquiries, research discussions, collaboration
+and professional communication, please contact me through
+the links provided.
 Thank you for visiting my academic portfolio.
 I welcome opportunities to exchange ideas,
 discuss research and connect with the academic community.
@@ -1075,11 +2085,29 @@ discuss research and connect with the academic community.
 
 <div class="contact-links">
 
+<a class="contact-link" href="mailto:nitin.au02@gmail.com">
 <a href="mailto:nitin.au02@gmail.com">
 <span>Email</span>
 <strong>nitin.au02@gmail.com</strong>
 </a>
 
+<a class="contact-link"
+href="https://www.linkedin.com/in/nitin-sharma-449bb824/"
+target="_blank" rel="noopener">
+<span>LinkedIn</span>
+<strong>Professional Profile ↗</strong>
+</a>
+
+<a class="contact-link"
+href="https://scholar.google.com/citations?user=nA5j7yUAAAAJ&hl=en"
+target="_blank" rel="noopener">
+<span>Google Scholar</span>
+<strong>Research Publications ↗</strong>
+</a>
+
+<a class="contact-link"
+href="https://orcid.org/0009-0008-3451-1729"
+target="_blank" rel="noopener">
 <a href="https://www.linkedin.com/in/nitin-sharma-449bb824b/" target="_blank" rel="noopener">
 <span>LinkedIn</span>
 <strong>Visit my professional profile ↗</strong>
@@ -1095,6 +2123,11 @@ discuss research and connect with the academic community.
 <strong>0009-0008-3451-1729 ↗</strong>
 </a>
 
+<a class="contact-link"
+href="https://www.researchgate.net/profile/Nitin-Sharma-94"
+target="_blank" rel="noopener">
+<span>ResearchGate</span>
+<strong>Research Profile ↗</strong>
 <a href="https://www.researchgate.net/profile/Nitin-Sharma-94" target="_blank" rel="noopener">
 <span>ResearchGate</span>
 <strong>Visit research profile ↗</strong>
@@ -1109,6 +2142,11 @@ discuss research and connect with the academic community.
 
 <footer>
 <div class="container footer-inner">
+
+<p>© <span id="year"></span> Nitin Sharma. All rights reserved.</p>
+
+<p>Academic Research Portfolio | Human Resource Management</p>
+
 <p>© <span id="year"></span> Nitin Sharma. All rights reserved.</p>
 <p>Academic Research Portfolio</p>
 </div>
@@ -1116,6 +2154,43 @@ discuss research and connect with the academic community.
 
 <script>
 
+// Current year
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+// Mobile navigation
+const menuButton = document.getElementById("menuButton");
+const navLinks = document.getElementById("navLinks");
+
+menuButton.addEventListener("click", function() {
+  navLinks.classList.toggle("open");
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navLinks.classList.remove("open");
+  });
+});
+
+// Dark mode
+const themeButton = document.getElementById("themeButton");
+
+if (localStorage.getItem("theme") === "dark") {
+  document.documentElement.setAttribute("data-theme", "dark");
+}
+
+themeButton.addEventListener("click", function() {
+
+  const currentTheme =
+  document.documentElement.getAttribute("data-theme");
+
+  if (currentTheme === "dark") {
+    document.documentElement.removeAttribute("data-theme");
+    localStorage.setItem("theme", "light");
+  } else {
+    document.documentElement.setAttribute("data-theme", "dark");
+    localStorage.setItem("theme", "dark");
+  }
 document.getElementById("year").textContent =
 new Date().getFullYear();
 
